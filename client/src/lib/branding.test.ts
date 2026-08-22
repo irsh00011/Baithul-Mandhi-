@@ -11,8 +11,8 @@ describe("Bait Al Mandi branding", () => {
   });
 
   it("references durable web-storage assets", () => {
-    expect(BRAND.logo).toMatch(/^\/manus-storage\//);
-    expect(BRAND.texture).toMatch(/^\/manus-storage\//);
-    expect(BRAND.emptyArt).toMatch(/^\/manus-storage\//);
+    expect(BRAND.logo).toBe("/brand/logo-enhanced.png");
+    expect(BRAND.texture).toBe("/brand/reception-texture.webp");
+    expect(BRAND.emptyArt).toBe("/brand/waiting-illustration.webp");
   });
 });

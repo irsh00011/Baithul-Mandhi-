@@ -9,7 +9,7 @@
   "orientation": "portrait-primary",
   "icons": [
     {
-      "src": "/manus-storage/logo-enhanced_8045266a.png",
+      "src": "/brand/logo-enhanced.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"

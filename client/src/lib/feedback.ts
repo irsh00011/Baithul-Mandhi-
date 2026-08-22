@@ -1,4 +1,4 @@
-export const QUEUE_CONFIRMATION_SOUND = "/manus-storage/queue-confirmation_83e363d7.mp3";
+export const QUEUE_CONFIRMATION_SOUND = "/sounds/queue-confirmation.mp3";
 
 export function playQueueConfirmation() {
   if (typeof Audio === "undefined") return;
