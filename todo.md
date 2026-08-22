@@ -1,0 +1,24 @@
+# Project TODO
+
+- [x] Port the supplied application’s PIN access flow
+- [x] Port active queue and party registration workflow
+- [x] Port live wait timers and urgency states
+- [x] Port served records and record deletion/undo behavior
+- [x] Port CSV daily reporting and download behavior
+- [x] Preserve on-device persistence with Bait Al Mandi storage keys
+- [x] Replace all visible Nahdi/Nandhi branding with Bait Al Mandi branding
+- [x] Replace metadata, app labels, filenames, and storage keys with Bait Al Mandi values
+- [x] Apply refined Bait Al Mandi red-and-white palette and matching typography
+- [x] Preserve responsive sidebar navigation and mobile menu behavior
+- [x] Preserve admin settings, install affordances, feedback states, and accessible controls
+- [x] Add clearly marked location placeholder in the brand area
+- [x] Prepare a web-ready logo enhancement preserving original marks, wording, and composition
+- [x] Upload and reference production-ready static assets through web storage
+- [x] Add or update Vitest coverage for branding constants and workflow utilities
+- [x] Run type checking, unit tests, production build, and responsive visual verification
+- [x] Review final todo status and save a delivery checkpoint
+- [x] Replace LOCATION PLACEHOLDER with Thiruvanmiyur, Chennai across the brand area
+- [ ] Push all project files to https://github.com/irsh00011/Baithul-Mandhi-.git
+- [ ] Configure and deploy the project through Vercel
+- [ ] Verify the Vercel production URL and PWA install metadata
+- [ ] Deliver the GitHub repository and production links
